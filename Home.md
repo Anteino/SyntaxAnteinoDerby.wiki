@@ -19,8 +19,7 @@ There are three main Boolean values in the game which are of great importance:
 * derbyCountDownStarted
 * vehiclesSetUp
 
-In this table, it can be seen what combinations are related to what game states chronologically:
-![](http://forum.sa-mp.com/attachment.php?attachmentid=9571&stc=1&d=1447730061)
+In this table, it can be seen what combinations are related to what game states chronologically: [Rule scheme.](http://forum.sa-mp.com/attachment.php?attachmentid=9571&stc=1&d=1447730061)
 
 After the first two players joined, a countdown is started, giving other players the time to join. When this timer is hit and there are still enough players, derbyCountDownStarted is triggered. When the countdown is through, derbyStarted is triggered. When the max game duration is achieved or only one player is left the game and its variables are reset.
 
