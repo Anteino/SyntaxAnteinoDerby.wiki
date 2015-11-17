@@ -20,14 +20,7 @@ There are three main Boolean values in the game which are of great importance:
 * vehiclesSetUp
 
 In this table, it can be seen what combinations are related to what game states chronologically:
-
-derbyStarted	derbyCountDownStarted	vehiclesSetUp	Game state
-False	        False	                False	        Waiting for players
-False	        True	                False	        Counting down, setting up vehicles
-False	        True	                True	        Waiting for countdown to finish
-True	        False	                True	        Derby is started and vehicles are released, setting vehiclesSetUp to false
-True	        False	                False	        Game is running
-False	        False	                False	        Game has been ended
+![](http://forum.sa-mp.com/attachment.php?attachmentid=9571&stc=1&d=1447730061)
 
 After the first two players joined, a countdown is started, giving other players the time to join. When this timer is hit and there are still enough players, derbyCountDownStarted is triggered. When the countdown is through, derbyStarted is triggered. When the max game duration is achieved or only one player is left the game and its variables are reset.
 
